@@ -4,7 +4,6 @@ Stay muted, climb more.
 
 - A lightweight, portable app that blocks Enter while you're in a League match.
 
-Download it now!
 **[Download the latest version](https://github.com/Goiox/NoFlame/releases/latest)**
 
 
@@ -13,4 +12,8 @@ Download it now!
 
 
 
-<img width="1324" height="408" alt="NoFlame-languages" src="https://github.com/user-attachments/assets/dd36dede-4a49-474d-8ef8-a91f60b06efd" />
+
+  <img width="500" height="110" alt="NoFlame-languages (3)" src="https://github.com/user-attachments/assets/bd0fd5a7-3b02-4f8d-9962-fe26aa999a9f" />
+
+
+
